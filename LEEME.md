@@ -59,7 +59,7 @@ Squarespace → Dominios → alainhe.com → **DNS → DNS Settings → Custom R
 
 ## Pendientes
 
-- Enlaces de los proyectos (repositorios, paper): agrégalos cuando los tengas.
+- Enlaces de los proyectos (repositorios): agrégalos cuando los tengas.
 - GitHub en el pie de página: se puede agregar cuando tengas tu perfil.
 - `[Describe aquí un caso…]` en Trabajo, `[Tu observación…]` en Sobre mí y `[Nombre de la serie]` en Fotografía.
 
