@@ -23,16 +23,14 @@ Ya está activo: la clave de Web3Forms está en `sobre-mi.html`. Los mensajes ll
 
 Las fotos de `img/` son provisionales: cada una dice qué va ahí. Para cambiar una, guarda tu foto **con el mismo nombre** (en .jpg) y reemplaza el archivo.
 
-| Archivo | Va en | Formato sugerido |
+| Archivo | Va en | Estado |
 |---|---|---|
-| `inicio-01-foto-de-calle.jpg` | Inicio · Ver / 01 | horizontal 4:3 |
-| `ciudad-01-mapa-de-movilidad.jpg` | Ciudad · Ver / 02 | horizontal 4:3 |
-| `trabajo-01-fila-ventanilla-o-tramite.jpg` | Trabajo · Ver / 03 | horizontal 4:3 |
-| `fotografia-01-foto-de-calle.jpg` | Galería (grande) | 16:9 |
-| `fotografia-02` a `05` | Galería | vertical 4:5 |
-| `fotografia-06` y `07` | Galería | horizontal 3:2 |
-| `sobre-mi-01-retrato.jpg` | Sobre mí | vertical 4:5 |
-| `sobre-mi-02-autorretrato-u-objeto-personal.jpg` | Sobre mí · Ver / 04 | horizontal 4:3 |
+| `inicio-01-foto-de-calle.jpg` | Inicio · Ver / 01 | Cartagena, 2026 |
+| `ciudad-01-mapa-de-movilidad.jpg` | Ciudad · Ver / 02 | Medellín, 2026 |
+| `trabajo-01-cafe-sifon.jpg` | Trabajo · Ver / 03 (vertical 4:5) | Café en sifón |
+| `fotografia-01` a `07` | Galería, serie Colombia 2026 | 7 fotos en 3 filas |
+| `sobre-mi-01-retrato.jpg` | Sobre mí | Valle de Cocora, 2026 |
+| `sobre-mi-02-autorretrato-u-objeto-personal.jpg` | Sobre mí · Ver / 04 | Provisional |
 
 Exporta a unos 1600 px de ancho para que carguen rápido. Si una foto tiene otra proporción, se recorta sola al centro.
 

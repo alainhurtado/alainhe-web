@@ -30,6 +30,9 @@ img{max-width:100%;min-width:0}
 .form button:disabled{opacity:.6}
 #form-estado{margin:0;min-height:1.5em}
 @media (max-width:640px){nav,section,footer>div{padding-left:20px!important;padding-right:20px!important}}
+.fila{display:flex;gap:12px}
+.fila img{min-width:0;width:100%;height:auto;object-fit:cover;display:block;background:#D8D5CD}
+@media (max-width:700px){.fila{flex-direction:column}.fila img{flex:none!important;width:100%}}
 </style>
 </head>
 <body>
@@ -57,11 +60,11 @@ img{max-width:100%;min-width:0}
 </div>
 </section>
 <section style="max-width: 1280px; margin: 0 auto; padding: 56px 40px 0; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><img src="img/fotografia-01-foto-de-calle.jpg" alt="Foto de calle" loading="lazy" style="flex: 2 1 560px; aspect-ratio: 16 / 9; background: #D8D5CD; object-fit: cover; display: block"><img src="img/fotografia-02-foto-nocturna.jpg" alt="Foto nocturna" loading="lazy" style="flex: 1 1 300px; aspect-ratio: 4 / 5; background: #D8D5CD; object-fit: cover; display: block"></div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><img src="img/fotografia-03-foto-de-calle.jpg" alt="Foto de calle" loading="lazy" style="flex: 1 1 300px; aspect-ratio: 4 / 5; background: #D8D5CD; object-fit: cover; display: block"><img src="img/fotografia-04-retrato-urbano.jpg" alt="Retrato urbano" loading="lazy" style="flex: 1 1 300px; aspect-ratio: 4 / 5; background: #D8D5CD; object-fit: cover; display: block"><img src="img/fotografia-05-foto-nocturna.jpg" alt="Foto nocturna" loading="lazy" style="flex: 1 1 300px; aspect-ratio: 4 / 5; background: #D8D5CD; object-fit: cover; display: block"></div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><img src="img/fotografia-06-larga-exposicion.jpg" alt="Larga exposición" loading="lazy" style="flex: 1 1 460px; aspect-ratio: 3 / 2; background: #D8D5CD; object-fit: cover; display: block"><img src="img/fotografia-07-foto-horizontal.jpg" alt="Foto horizontal" loading="lazy" style="flex: 1 1 460px; aspect-ratio: 3 / 2; background: #D8D5CD; object-fit: cover; display: block"></div>
+<div class="fila"><img src="img/fotografia-01-plaza.jpg" alt="Hombre con gorra y lentes recargado en un bolardo, en una plaza con casas coloniales y decoraciones navideñas rojas y doradas" loading="lazy" style="flex: 1.5 1 0; aspect-ratio: 3 / 2"><img src="img/fotografia-02-guitarrista.jpg" alt="Señor mayor con sombrero blanco tocando la guitarra sentado en una banqueta, mientras la gente pasa" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"></div>
+<div class="fila"><img src="img/fotografia-03-billar.jpg" alt="Un salón de billar visto de noche a través de una puerta enmarcada con luces navideñas" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-04-dulces.jpg" alt="Vendedor de fresas con chocolate y manzanas caramelizadas en su carrito, de noche, con luces navideñas al fondo" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-05-bomberos.jpg" alt="Camión de bomberos rojo estacionado de noche en una calle con cables y faroles, junto a un bombero" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"></div>
+<div class="fila"><img src="img/fotografia-06-jeeps.jpg" alt="Dos jeeps clásicos, uno turquesa y otro naranja, estacionados lado a lado bajo árboles" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-07-banca.jpg" alt="Banca azul con la frase «Relájese, todavía nos queda mucha vida» escrita a mano" loading="lazy" style="flex: 1.5 1 0; aspect-ratio: 3 / 2"></div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 12px">
-<p class="lbl" style="margin: 0">Serie / [Nombre de la serie] / 2026</p>
+<p class="lbl" style="margin: 0">Serie / Colombia / 2026</p>
 <a href="https://www.instagram.com/mirada.alien/" target="_blank" rel="noopener" style="font-weight: 600; padding: 10px 0; color: #C8361C">Más series en Instagram ↗</a>
 </div>
 </section>
