@@ -17,7 +17,7 @@ Sitio estático de 5 páginas, listo para publicarse gratis en GitHub Pages.
 
 ## 1. Formulario de contacto
 
-Ya está activo: la clave de Web3Forms está en `sobre-mi.html`. Los mensajes llegan a contacto@alainhe.com. La opción "Solicitar CV" se elige sola cuando alguien entra desde los botones de Currículum.
+Ya está activo: la clave de Web3Forms está en `sobre-mi.html`. Los mensajes llegan al correo configurado en Web3Forms. La opción "Solicitar CV" se elige sola cuando alguien entra desde los botones de Currículum.
 
 ## 2. Poner tus fotos
 
