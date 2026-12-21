@@ -30,7 +30,7 @@ Las fotos de `img/` son provisionales: cada una dice qué va ahí. Para cambiar 
 | `trabajo-01-cafe-sifon.jpg` | Trabajo · Ver / 03 (vertical 4:5) | Café en sifón |
 | `fotografia-01` a `07` | Galería, serie Colombia 2026 | 7 fotos en 3 filas |
 | `sobre-mi-01-retrato.jpg` | Sobre mí | Valle de Cocora, 2026 |
-| `sobre-mi-02-autorretrato-u-objeto-personal.jpg` | Sobre mí · Ver / 04 | Provisional |
+| `sobre-mi-02-callejon-asia.jpg` | Sobre mí · Ver / 04 | Ho Chi Minh · 2025 |
 
 Exporta a unos 1600 px de ancho para que carguen rápido. Si una foto tiene otra proporción, se recorta sola al centro.
 
