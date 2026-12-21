@@ -75,3 +75,9 @@ Al dar clic en una foto de `fotografia.html` se abre un visor con título, descr
 - `data-desc`: descripción. Si queda vacía (`data-desc=""`), solo se ven título y lugar.
 - `data-lugar`: lugar y año.
 - No uses comillas dobles `"` dentro del texto; usa « » o comillas simples.
+
+## Imágenes ligeras y vista previa
+
+- La galería muestra versiones ligeras desde `img/m/` (máx. 1000 px) y el visor abre la original de `img/` (atributo `data-full`). Si agregas una foto a la galería, pon las dos versiones.
+- `img/og-alainhe.jpg` (1200×630) es la imagen que aparece al compartir el enlace en WhatsApp, LinkedIn, etc.
+- `img/apple-touch-icon.png` es el ícono al guardar el sitio en la pantalla de inicio del celular.
