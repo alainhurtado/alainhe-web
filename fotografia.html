@@ -33,6 +33,26 @@ img{max-width:100%;min-width:0}
 .fila{display:flex;gap:12px}
 .fila img{min-width:0;width:100%;height:auto;object-fit:cover;display:block;background:#D8D5CD}
 @media (max-width:700px){.fila{flex-direction:column}.fila img{flex:none!important;width:100%}}
+.fila img{cursor:zoom-in;transition:opacity .2s}.fila img:hover{opacity:.88}
+.fila img:focus-visible{outline:2px solid #C8361C;outline-offset:3px}
+#lb{position:fixed;inset:0;z-index:50;background:#141413;color:#EDEBE5;display:none;font-family:'Inter Tight',system-ui,sans-serif}
+#lb.abierto{display:flex}
+#lb .lb-cuerpo{flex:1;display:flex;gap:40px;padding:64px 88px 40px;min-height:0;align-items:center}
+#lb .lb-foto{flex:1 1 auto;min-width:0;height:100%;display:flex;align-items:center;justify-content:center}
+#lb .lb-foto img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+#lb .lb-texto{flex:0 0 300px;display:flex;flex-direction:column;gap:14px}
+#lb .lb-num{margin:0;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#B9B6AE}
+#lb h2{margin:0;font-size:30px;line-height:1.2;font-weight:500}
+#lb .lb-desc{margin:0;font-size:16px;line-height:1.6;color:#C9C6BE}
+#lb .lb-desc:empty{display:none}
+#lb .lb-lugar{margin:0;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#C8361C}
+#lb button{position:absolute;background:none;border:0;color:#EDEBE5;font:inherit;cursor:pointer;padding:12px;line-height:1}
+#lb button:hover{color:#fff}#lb button:focus-visible{outline:2px solid #C8361C}
+#lb .lb-cerrar{top:14px;right:18px;font-size:30px}
+#lb .lb-ant,#lb .lb-sig{top:50%;transform:translateY(-50%);font-size:34px}
+#lb .lb-ant{left:16px}#lb .lb-sig{right:16px}
+@media (max-width:860px){#lb .lb-cuerpo{flex-direction:column;justify-content:center;padding:60px 20px 76px;gap:20px;overflow-y:auto}#lb .lb-foto{height:auto;flex:0 1 auto;max-height:62vh}#lb .lb-foto img{max-height:62vh}#lb .lb-texto{flex:none;width:100%}#lb h2{font-size:24px}#lb .lb-ant,#lb .lb-sig{top:auto;bottom:10px;transform:none;font-size:28px}}
+body.lb-on{overflow:hidden}
 </style>
 </head>
 <body>
@@ -60,11 +80,11 @@ img{max-width:100%;min-width:0}
 </div>
 </section>
 <section style="max-width: 1280px; margin: 0 auto; padding: 56px 40px 0; display: flex; flex-direction: column; gap: 12px">
-<div class="fila"><img src="img/fotografia-01-plaza.jpg" alt="Hombre con gorra y lentes recargado en un bolardo, en una plaza con casas coloniales y decoraciones navideñas rojas y doradas" loading="lazy" style="flex: 1.5 1 0; aspect-ratio: 3 / 2"><img src="img/fotografia-02-guitarrista.jpg" alt="Señor mayor con sombrero blanco tocando la guitarra sentado en una banqueta, mientras la gente pasa" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"></div>
-<div class="fila"><img src="img/fotografia-03-billar.jpg" alt="Un salón de billar visto de noche a través de una puerta enmarcada con luces navideñas" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-04-dulces.jpg" alt="Vendedor de fresas con chocolate y manzanas caramelizadas en su carrito, de noche, con luces navideñas al fondo" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-05-bomberos.jpg" alt="Camión de bomberos rojo estacionado de noche en una calle con cables y faroles, junto a un bombero" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"></div>
-<div class="fila"><img src="img/fotografia-06-jeeps.jpg" alt="Dos jeeps clásicos, uno turquesa y otro naranja, estacionados lado a lado bajo árboles" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-07-banca.jpg" alt="Banca azul con la frase «Relájese, todavía nos queda mucha vida» escrita a mano" loading="lazy" style="flex: 1.5 1 0; aspect-ratio: 3 / 2"></div>
+<div class="fila"><img src="img/fotografia-01-plaza.jpg" data-titulo="La espera" data-lugar="Colombia · 2026" data-desc="" alt="Hombre con gorra y lentes recargado en un bolardo, en una plaza con casas coloniales y decoraciones navideñas rojas y doradas" loading="lazy" style="flex: 1.5 1 0; aspect-ratio: 3 / 2"><img src="img/fotografia-02-guitarrista.jpg" data-titulo="Serenata de banqueta" data-lugar="Colombia · 2026" data-desc="" alt="Señor mayor con sombrero blanco tocando la guitarra sentado en una banqueta, mientras la gente pasa" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"></div>
+<div class="fila"><img src="img/fotografia-03-billar.jpg" data-titulo="Billar de barrio" data-lugar="Colombia · 2026" data-desc="" alt="Un salón de billar visto de noche a través de una puerta enmarcada con luces navideñas" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-04-dulces.jpg" data-titulo="Fresas con chocolate" data-lugar="Colombia · 2026" data-desc="" alt="Vendedor de fresas con chocolate y manzanas caramelizadas en su carrito, de noche, con luces navideñas al fondo" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-05-bomberos.jpg" data-titulo="Guardia nocturna" data-lugar="Colombia · 2026" data-desc="" alt="Camión de bomberos rojo estacionado de noche en una calle con cables y faroles, junto a un bombero" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"></div>
+<div class="fila"><img src="img/fotografia-06-jeeps.jpg" data-titulo="Turquesa y naranja" data-lugar="Colombia · 2026" data-desc="" alt="Dos jeeps clásicos, uno turquesa y otro naranja, estacionados lado a lado bajo árboles" loading="lazy" style="flex: 0.6667 1 0; aspect-ratio: 2 / 3"><img src="img/fotografia-07-banca.jpg" data-titulo="Todavía queda mucha vida" data-lugar="Colombia · 2026" data-desc="" alt="Banca azul con la frase «Relájese, todavía nos queda mucha vida» escrita a mano" loading="lazy" style="flex: 1.5 1 0; aspect-ratio: 3 / 2"></div>
 <p class="lbl" style="margin: 0; padding-top: 12px">Serie / Colombia / 2026</p>
-<div class="fila" style="margin-top: 56px"><img src="img/fotografia-08-shanghai-aerea.jpg" alt="Vista desde lo alto de un rascacielos de Shanghai al atardecer: una torre de vidrio enorme, avenidas iluminadas, barrios de casas bajas y el río al fondo" loading="lazy" style="flex: 0.75 1 0; aspect-ratio: 3 / 4"><img src="img/fotografia-09-1000-trees.jpg" alt="Terraza con sillas plegables y techos de teja, frente a un edificio con macetas gigantes y árboles en sus columnas, y torres de departamentos detrás" loading="lazy" style="flex: 0.75 1 0; aspect-ratio: 3 / 4"><img src="img/fotografia-10-wuzhen.jpg" alt="Barca de madera avanzando a remo por un canal verde, junto a casas antiguas de madera construidas sobre el agua" loading="lazy" style="flex: 1.3333 1 0; aspect-ratio: 4 / 3"></div>
+<div class="fila" style="margin-top: 56px"><img src="img/fotografia-08-shanghai-aerea.jpg" data-titulo="Desde arriba" data-lugar="Shanghai · 2025" data-desc="" alt="Vista desde lo alto de un rascacielos de Shanghai al atardecer: una torre de vidrio enorme, avenidas iluminadas, barrios de casas bajas y el río al fondo" loading="lazy" style="flex: 0.75 1 0; aspect-ratio: 3 / 4"><img src="img/fotografia-09-1000-trees.jpg" data-titulo="Árboles en las columnas" data-lugar="Shanghai · 2025" data-desc="" alt="Terraza con sillas plegables y techos de teja, frente a un edificio con macetas gigantes y árboles en sus columnas, y torres de departamentos detrás" loading="lazy" style="flex: 0.75 1 0; aspect-ratio: 3 / 4"><img src="img/fotografia-10-wuzhen.jpg" data-titulo="Ciudad de agua" data-lugar="Wuzhen · 2025" data-desc="" alt="Barca de madera avanzando a remo por un canal verde, junto a casas antiguas de madera construidas sobre el agua" loading="lazy" style="flex: 1.3333 1 0; aspect-ratio: 4 / 3"></div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 12px">
 <p class="lbl" style="margin: 0">Serie / Asia / 2025</p>
 <a href="https://www.instagram.com/mirada.alien/" target="_blank" rel="noopener" style="font-weight: 600; padding: 10px 0; color: #C8361C">Más series en Instagram ↗</a>
@@ -92,5 +112,39 @@ img{max-width:100%;min-width:0}
 </footer>
 
 </div>
+<div id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-titulo">
+<button class="lb-cerrar" type="button" aria-label="Cerrar">×</button>
+<button class="lb-ant" type="button" aria-label="Foto anterior">←</button>
+<button class="lb-sig" type="button" aria-label="Foto siguiente">→</button>
+<div class="lb-cuerpo"><div class="lb-foto"><img alt=""></div>
+<div class="lb-texto"><p class="lb-num"></p><h2 id="lb-titulo"></h2><p class="lb-desc"></p><p class="lb-lugar"></p></div></div>
+</div>
+<script>
+(function(){
+var fotos=[].slice.call(document.querySelectorAll('.fila img')),lb=document.getElementById('lb'),
+img=lb.querySelector('.lb-foto img'),i=0,origen=null,x0=null;
+function dos(n){return (n<10?'0':'')+n}
+function ver(k){i=(k+fotos.length)%fotos.length;var f=fotos[i];
+img.src=f.getAttribute('src');img.alt=f.alt;
+lb.querySelector('.lb-num').textContent=dos(i+1)+' / '+dos(fotos.length);
+lb.querySelector('h2').textContent=f.dataset.titulo||'';
+lb.querySelector('.lb-desc').textContent=f.dataset.desc||'';
+lb.querySelector('.lb-lugar').textContent=f.dataset.lugar||'';}
+function abrir(k){origen=document.activeElement;ver(k);lb.classList.add('abierto');document.body.classList.add('lb-on');lb.querySelector('.lb-cerrar').focus();}
+function cerrar(){lb.classList.remove('abierto');document.body.classList.remove('lb-on');if(origen)origen.focus();}
+fotos.forEach(function(f,k){f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Ver foto: '+(f.dataset.titulo||f.alt));
+f.addEventListener('click',function(){abrir(k)});
+f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir(k)}});});
+lb.querySelector('.lb-cerrar').onclick=cerrar;
+lb.querySelector('.lb-ant').onclick=function(){ver(i-1)};
+lb.querySelector('.lb-sig').onclick=function(){ver(i+1)};
+lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-cuerpo')||e.target.classList.contains('lb-foto'))cerrar()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('abierto'))return;
+if(e.key==='Escape')cerrar();else if(e.key==='ArrowLeft')ver(i-1);else if(e.key==='ArrowRight')ver(i+1);
+else if(e.key==='Tab'){var b=[].slice.call(lb.querySelectorAll('button')),a=b.indexOf(document.activeElement);e.preventDefault();b[(a+(e.shiftKey?-1:1)+b.length)%b.length].focus();}});
+lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)ver(i+(d<0?1:-1));x0=null});
+})();
+</script>
 </body>
 </html>

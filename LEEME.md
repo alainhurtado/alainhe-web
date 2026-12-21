@@ -62,3 +62,16 @@ Squarespace → Dominios → alainhe.com → **DNS → DNS Settings → Custom R
 - Enlaces de los proyectos (repositorios, paper): agrégalos cuando los tengas.
 - GitHub en el pie de página: se puede agregar cuando tengas tu perfil.
 - `[Describe aquí un caso…]` en Trabajo, `[Tu observación…]` en Sobre mí y `[Nombre de la serie]` en Fotografía.
+
+## Títulos y descripciones de las fotos (visor)
+
+Al dar clic en una foto de `fotografia.html` se abre un visor con título, descripción y lugar. Se editan en la etiqueta `<img>` de cada foto:
+
+```html
+<img src="img/fotografia-02-guitarrista.jpg" data-titulo="Serenata de banqueta" data-lugar="Colombia · 2026" data-desc="Tu descripción aquí" ...>
+```
+
+- `data-titulo`: título que aparece en grande.
+- `data-desc`: descripción. Si queda vacía (`data-desc=""`), solo se ven título y lugar.
+- `data-lugar`: lugar y año.
+- No uses comillas dobles `"` dentro del texto; usa « » o comillas simples.
